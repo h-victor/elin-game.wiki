@@ -1,4 +1,4 @@
-* [[Home]]  
+* [[Accueil|Home]]  
 * [[Cadre du projet]]  
   * [[Cadre scolaire|Cadre-du-projet#contexte-scolaire]]
   * [[Notre quotidien|Cadre-du-projet#notre-quotidien]]  
