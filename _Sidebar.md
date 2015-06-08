@@ -2,4 +2,4 @@
 * [[Cadre du projet]]  
   * [[Cadre scolaire|Cadre-du-projet#cadre-scolaire]]
   * [[Notre quotidien|Cadre-du-projet#notre-quotidien]]  
-  * [[Equipe|Cadre-du-projet#Le-groupe-est]]
+  * [[Equipe|Cadre-du-projet#le-groupe-est-constitu%C3%A9-de-]]
