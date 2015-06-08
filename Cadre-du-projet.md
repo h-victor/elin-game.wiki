@@ -9,8 +9,8 @@ Nous avons voulu voir le projet de manière pédagogique(pour apprendre :p).  No
 Ecrire un scénario, dessiner, coder, animer, etc... telles sont les activités qui rythment notre quotidien.
 
 ## Le groupe est constitué de :  
-Victor H.  
-Michael A.  
-Maxime C.  
-Jean-Luc V.  
-Rodolphe P.  
+Victor H.([h-victor](https://github.com/h-victor/))  
+Michael A.(jmika-coding)  
+Maxime C.(Rhoh)  
+Jean-Luc V.(vujeanluc)  
+Rodolphe P.(kikoololmdrxdd)  
