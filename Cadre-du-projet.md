@@ -10,7 +10,7 @@ Ecrire un scénario, dessiner, coder, animer, etc... telles sont les activités 
 
 ## Le groupe est constitué de :  
 Victor H.([h-victor](https://github.com/h-victor/))  
-Michael A.(jmika-coding)  
-Maxime C.(Rhoh)  
-Jean-Luc V.(vujeanluc)  
-Rodolphe P.(kikoololmdrxdd)  
+Michael A.([jmika-coding](https://github.com/jmika-coding/))  
+Maxime C.([Rhoh](https://github.com/Rhoh/))  
+Jean-Luc V.([vujeanluc](https://github.com/vujeanluc/))  
+Rodolphe P.([kikoololmdrxdd](https://github.com/kikoololmdrxdd/))  
