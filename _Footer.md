@@ -1,4 +1,3 @@
-
 ***
 Groupe InfoP7  
 Projet ESIEE Paris  
