@@ -8,5 +8,5 @@ Incarnez Marten(le petit guerrier) et suivez Elin(princesse déchue) afin de pro
 Dans cette aventure, vous devrez partir à la conquête des fonctionnalités du Smartphone, telles que :
 - Rotation écran 
 - Gyroscope 
-- Capteurs de proximité, de luminosité
+- Capteurs de proximité, de luminosité  
 et bien d'autres...
