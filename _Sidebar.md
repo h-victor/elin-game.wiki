@@ -5,4 +5,4 @@
   * [[Equipe|Cadre-du-projet#le-groupe-est-constitu%C3%A9-de-]]
 * [[Fonctionnalités]]
   * [[Touchscreen|Fonctionnalités#touchscreen]]
-    * [[Se déplacer|Fonctionnalités#d%C3%A9placement-du-joueur]
+    * [[Se déplacer|Fonctionnalités#d%C3%A9placement-du-joueur]]
