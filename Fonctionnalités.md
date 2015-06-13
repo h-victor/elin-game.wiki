@@ -16,7 +16,9 @@ Cliquez sur un monstre et Marten se charge de l'attaquer grâce à son épée.
 ### Création d'objets  
 Elin peut se transformer en pont ou échelle pour permettre à Marten d'avancer dans l'aventure.  
 
-Etirez Elin pour former un pont ou une échelle.
+Etirez Elin pour former un pont ou une échelle.  
+  
+![CreationObjet](http://imageshack.com/a/img673/5241/5Mm1wf.png)
   
 ## Accéléromètre  
 ### Rotation écran  
