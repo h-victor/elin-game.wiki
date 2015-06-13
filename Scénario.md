@@ -7,41 +7,41 @@ Elin : protective, têtu, enthousiaste. (Comme une mère)
 
 Script/ dialogue  
 Pour l’âme de la princesse Elin repose en paix, celle-ci cherche à se venger de l’acte malveillant dans la forêt. La princesse ne pouvant accomplir cette vengeance seule, elle part dans un premier temps à la recherche de Marten.  
-Après 4 ans de dure recherche, l'histoire débute par l'arrivé du fantôme de la princesse Elin sur l'île Yorick.
-Marten entrain de dormir par terre près d'un feu de camp, Elin parle.
-Elin: Hey! Marten! Pst hey!
-Marten se réveille mais reste à moitié endormi
-Marten: Qui me parle ? Zzz
-Puis il se rendort, Elin prend alors une braise et brûle Marten, il se reveille donc en sursaut et vois la princesse.
-Marten : Princesse Elin ? C’est bien vous ?! Je dois encore être en train de rêver.
-Elin: Marten, tu veux encore que je te brûle ?
-Marten: Non ça ira, pourquoi êtes-vous ici? Je vous croyais morte par l'incendie.
-Elin: Je le suis. Mais mon esprit ne sera pas en paix tant que je n'aurais pas rétablie la vérité! Je sais qui est à l'origine de l'incendie! C'est mon oncle, le frère du roi Elrik, Hrólf!
-Marten: Je suis si content de vous revoir! 
-Il essaie d'attraper Elin mais il tombe par terre
-Elin: Hey ! Est-ce que tu m'as écouté? J'ai dit que c'est le frère du roi, Hrólf qui a provoqué l'incendie! Il faut que tu retournes au royaume pour le dire au roi et punir le véritable meurtrier.
-Marten: Mais comment vais-je faire? Je ne peux pas quitter l'île.
-Elin: T’en fais pas, je vais t'aider à quitter l'île.
-(Présentation des commandes de base.)
-Elin: Suis-moi !
-(Présentation de la commande touch.)
-Elin: Je peux aussi me transformer en pont ou en échelle.
-(Présentation de la commande pinch.)
-Après avoir traversé le fossé, les deux personnages se retrouvent coincés par un monstre. 
-Elin : va-t’en!  Il y a un monstre. Allez Marten élimine le!
-Marten fonce dans le monstre et se fait battre. Elin ramène Marten au point de départ.
-Elin : Pourquoi tu n'as pas dégainé ton épée? Tu aurais pu les battre en deux coups.
-Marten : Désolé princesse, je n'ai pas d'épée et je ne sais pas me battre. 
-Elin : Alors pourquoi tu as foncé sur le monstre? N’accordes-tu aucune importance à ta vie ?
-Marten : Je ne voulais pas vous décevoir !
-Elin : On va passer par un autre chemin!
-Elin et Marten passent par un autre chemin (le joueur joue et doit passer 2 map) et se retrouvent dans un cul de sac (la deuxième map).
-Elin : Zut alors ! On se retrouve encore coincé!
-Un elfe noir sortit de la terre, appelle Marten.
-Volund : Pardonnez-moi de vous déranger mais ça fais un moment que je vous suis et j'ai l'impression que vous aviez des problèmes avec une bête de la forêt.
-Marten : Qui êtes-vous ? Et pourquoi êtes-vous ici ?
-Volund : Je m'appelle Volund et je vis ici sous la terre. Nous avons été chassés de la surface de cette terre par ces bêtes et je pense que vous pouvez nous aider à les battre.
-Marten : Mais comment ? Je n'ai pas d'épée et je ne sais pas me battre.
+Après 4 ans de dure recherche, l'histoire débute par l'arrivé du fantôme de la princesse Elin sur l'île Yorick.  
+_Marten entrain de dormir par terre près d'un feu de camp, Elin parle._  
+Elin: Hey! Marten! Pst hey!  
+_Marten se réveille mais reste à moitié endormi_  
+Marten: Qui me parle ? _Zzz_  
+_Puis il se rendort, Elin prend alors une braise et brûle Marten, il se reveille donc en sursaut et vois la princesse._  
+Marten : Princesse Elin ? C’est bien vous ?! Je dois encore être en train de rêver.  
+Elin: Marten, tu veux encore que je te brûle ?  
+Marten: Non ça ira, pourquoi êtes-vous ici? Je vous croyais morte par l'incendie.  
+Elin: Je le suis. Mais mon esprit ne sera pas en paix tant que je n'aurais pas rétablie la vérité! Je sais qui est à l'origine de l'incendie! C'est mon oncle, le frère du roi Elrik, Hrólf!  
+Marten: Je suis si content de vous revoir!  
+_Il essaie d'attraper Elin mais il tombe par terre_
+Elin: Hey ! Est-ce que tu m'as écouté? J'ai dit que c'est le frère du roi, Hrólf qui a provoqué l'incendie! Il faut que tu retournes au royaume pour le dire au roi et punir le véritable meurtrier.  
+Marten: Mais comment vais-je faire? Je ne peux pas quitter l'île.  
+Elin: T’en fais pas, je vais t'aider à quitter l'île.  
+_(Présentation des commandes de base.)_
+Elin: Suis-moi!  
+_(Présentation de la commande touch.)_  
+Elin: Je peux aussi me transformer en pont ou en échelle.  
+_(Présentation de la commande pinch.)_  
+_Après avoir traversé le fossé, les deux personnages se retrouvent coincés par un monstre._   
+Elin : va-t’en!  Il y a un monstre. Allez Marten élimine le!  
+_Marten fonce dans le monstre et se fait battre. Elin ramène Marten au point de départ._  
+Elin : Pourquoi tu n'as pas dégainé ton épée? Tu aurais pu les battre en deux coups.  
+Marten : Désolé princesse, je n'ai pas d'épée et je ne sais pas me battre.   
+Elin : Alors pourquoi tu as foncé sur le monstre? N’accordes-tu aucune importance à ta vie ?  
+Marten : Je ne voulais pas vous décevoir!  
+Elin : On va passer par un autre chemin!  
+_Elin et Marten passent par un autre chemin (le joueur joue et doit passer 2 map) et se retrouvent dans un cul de sac (la deuxième map)._
+Elin : Zut alors ! On se retrouve encore coincé!  
+_Un elfe noir sortit de la terre, appelle Marten._  
+Volund : Pardonnez-moi de vous déranger mais ça fais un moment que je vous suis et j'ai l'impression que vous aviez des problèmes avec une bête de la forêt.  
+Marten : Qui êtes-vous ? Et pourquoi êtes-vous ici ?  
+Volund : Je m'appelle Volund et je vis ici sous la terre. Nous avons été chassés de la surface de cette terre par ces bêtes et je pense que vous pouvez nous aider à les battre.  
+Marten : Mais comment ? Je n'ai pas d'épée et je ne sais pas me battre.  
 Volund : Je peux vous forger une épée et même si vous ne savez pas vous battre, je sens que vous avez beaucoup de courage. Vous dégagez une aura très spéciale. Pour fabriquer l'épée j'aurai besoin de deux coquilles de papillon noir de glace, tu peux le trouver sur les cimes des arbres.
 Marten rapporte les coquilles de papillon à Volund.
 Volund : Ah! Merci beaucoup! Venez dans mon atelier pour que je forge votre épée.		 Marten et Elin suivent Volund dans son atelier.*cling cling cling*
