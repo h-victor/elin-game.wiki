@@ -13,7 +13,7 @@ Marten sait se battre. Servez-vous comme un avantage.
 
 Cliquez sur un monstre et Marten se charge de l'attaquer grâce à son épée.
 
-![Attaque](http://imageshack.com/a/img540/1508/aWaxeg.png)  
+![Attaque](http://imageshack.com/a/img540/5226/CokXDa.png)  
 
 ### Création d'objets  
 Elin peut se transformer en pont ou échelle pour permettre à Marten d'avancer dans l'aventure.  
