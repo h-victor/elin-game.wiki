@@ -1,11 +1,15 @@
-Introduction  
+# Scénario
+
+***
+
+## Introduction  
 "  Il y a 4 ans un incendie surgie dans la forêt de Jöhgndur, tuant de nombreux animaux et la princesse Elin (brillante) du royaume des elfes. Marten (petit guerrier) qui était le gardien de la forêt ce soir-là, était le premier suspect de l'incendie et du meurtre de la princesse. Il fut alors jugé puis exilé par le roi Elrik sur l'île Yorick. "
 
-Caractère personnages  
+## Caractère personnages  
 Marten : innocent, naïf, volontaire. (Comme un enfant)  
 Elin : protective, têtu, enthousiaste. (Comme une mère) 
 
-Script/ dialogue  
+## Script/ dialogue  
 Pour l’âme de la princesse Elin repose en paix, celle-ci cherche à se venger de l’acte malveillant dans la forêt. La princesse ne pouvant accomplir cette vengeance seule, elle part dans un premier temps à la recherche de Marten.  
 Après 4 ans de dure recherche, l'histoire débute par l'arrivé du fantôme de la princesse Elin sur l'île Yorick.  
 _Marten entrain de dormir par terre près d'un feu de camp, Elin parle._  
