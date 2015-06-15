@@ -71,3 +71,5 @@ Réfléchissez bien ! Nos énigmes sont très dures. ;-)
 Le microphone permet d'enregistrer votre voix ou faire une action dans le jeu grâce à votre jolie voix.  
 
 Soufflez dans le micro pour simuler un vent/une tempête et peut-être faire tomber un objet de l'arbre mystère.
+
+![Micro](http://imageshack.com/a/img540/7021/Pnuvho.png)
