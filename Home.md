@@ -1,7 +1,9 @@
 # **Elin : le jeu !!**
 ***
 
-_Bienvenue sur la page Wiki d'Elin :_
+_Bienvenue sur la page Wiki d'Elin :_  
+  
+![Menu](http://imageshack.com/a/img661/9941/mYpJ57.jpg)
 
 Elin est un jeu de plateforme/énigme dont l'aventure se passe dans un monde imaginaire. 
 Incarnez Marten(le petit guerrier) et suivez Elin(princesse déchue) afin de protéger son royaume. 
