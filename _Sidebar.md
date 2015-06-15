@@ -6,7 +6,7 @@
 * [[Scénario]]
   * [[Introduction|Scénario#Introduction]]
   * [[Caractères des personnages|Scénario#caract%C3%A8re-personnages]]
-  * [[Scénario|Scénario#script-dialogue]]
+  * [[Script/dialogue|Scénario#script-dialogue]]
 * [[Fonctionnalités]]
   * [[Touchscreen|Fonctionnalités#touchscreen]]
     * [[Se déplacer|Fonctionnalités#d%C3%A9placement-du-joueur]]
