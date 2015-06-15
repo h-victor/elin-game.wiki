@@ -56,7 +56,10 @@ Nuit, et le jeu passe en mode nuit.
 ## Capteur de proximité  
 Le capteur de proximité permet d'éteindre des objets grâce à l'action de votre main.
 
-Approchez votre main du capteur de proximité pour éteindre ou allumer des objets dans le jeu(ex : une bougie, une lumière, etc...)
+Approchez votre main du capteur de proximité pour éteindre ou allumer des objets dans le jeu(ex : une bougie, une lumière, etc...)  
+  
+![CapteurProx](http://imageshack.com/a/img673/6513/BLIbAf.png)  
+
 ## Clavier Android
 Le clavier Android se déclenche lorsqu'une énigme fait son apparition.  
 
