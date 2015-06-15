@@ -13,4 +13,23 @@ Victor H.([h-victor](https://github.com/h-victor/))
 Michael A.([jmika-coding](https://github.com/jmika-coding/))  
 Maxime C.([Rhoh](https://github.com/Rhoh/))  
 Jean-Luc V.([vujeanluc](https://github.com/vujeanluc/))  
-Rodolphe P.([kikoololmdrxdd](https://github.com/kikoololmdrxdd/))  
+Rodolphe P.([kikoololmdrxdd](https://github.com/kikoololmdrxdd/)) 
+
+## Gestion de projet (méthode Agile/SCRUM)
+La gestion de projet est la méthode Agile/SCRUM.  
+Pour plus d'informations sur cette méthode de projet : [>>ici (agiliste.fr)<<](http://www.agiliste.fr/fiches/introduction-methodes-agiles/)
+
+## Outils utilisés
+
+### Développement
+•	**libGDX** (release 1.5.6) : Framework OpenSource permettant de développer un jeu sous plusieurs plateformes. Notre projet est principalement basé sous Android mais nous voulons avoir une version « minime » sous iOS.  
+•	**Eclipse IDE for Java Developers** (Eclipse Luna SR2 4.4.2) : outil de développement JAVA.  
+•	**Java developement kit** (7u79) : kit de développement JAVA.  
+•	**Android Development Tools for Eclipse** : Plug-in Android pour Eclipse.  
+•	**SDK Android** : librairie des fonctionnalités Android.  
+•	(développement iOS => RoboVM, XCode)  
+
+### Design
+•	**Overlap2D** 0.0.7 : logiciel permettant de dessiner le level design et UI.  
+•	**Spriter** (release b7) : logiciel permettant l’animation vectoriel des personnages.  
+•	**Inkscape** 0.91 : logiciel permettant le dessin vectoriel.  
