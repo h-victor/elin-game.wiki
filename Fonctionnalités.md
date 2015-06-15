@@ -65,7 +65,7 @@ Le clavier Android se déclenche lorsqu'une énigme fait son apparition.
 
 Réfléchissez bien ! Nos énigmes sont très dures. ;-)  
   
-![Clavier](http://imageshack.com/a/img537/7707/MiKNyW.png)  
+![Clavier](http://imageshack.com/a/img661/6236/pwxHvg.png)  
 
 ## Micro
 Le microphone permet d'enregistrer votre voix ou faire une action dans le jeu grâce à votre jolie voix.  
