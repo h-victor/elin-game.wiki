@@ -36,7 +36,7 @@ Le changement de plan permet de faire bouger Elin et Marten d'un plan à l'autre
   
 Secouez brièvement votre Smartphone pour faire bouger les personnages d'un plan à l'autre.
 
-![Chgmnt plan](http://imageshack.com/a/img903/9315/rDBiym.png)
+![Chgmnt plan](http://imageshack.com/a/img901/6370/eQEUNF.png)
 
 ### Retour vers le passé  
 Comment ça ? Elin a la faculté de faire un retour vers le passé.  
