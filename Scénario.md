@@ -74,29 +74,8 @@ Marten : Ok.
 _Le joueur va collecter du bois dans la forêt puis les rapporter à la plage._  
 _Volund répare le bateau. *cling cling cling*_    
 Volund : Voilà le bateau est réparé, vous pouvez y aller maintenant. A bientôt.  
-_Marten et Elin montent dans le bateau, et le bateau part. Au milieu de l’océan un tentacule géant détruit le bateau. Marten et Elin tombent coule au fond de l'océean._
+_Marten et Elin montent dans le bateau, et le bateau part. Au milieu de l’océan une tentacule géante détruit le bateau. Marten et Elin tombent et coule au fond de l'océan._
 
-(On arrive au deuxième monde)  
-(Le joueur traverse le monde sous-marin)  
-(Le joueur arrive devant le boss crabe)  
-(Le joueur bat le boss crabe et arrive au troisième monde)  
+To be continued...
 
-(On arrive au troisième monde)  
-(Le joueur traverse le monde desert)  
-(Le joueur arrive devant le boss Golem et Djinn)  
-(Le joueur bat le boss Golem et Djinn et arrive au quatrième monde)  
-
-(On arrive au quatrième monde)  
-(Le joueur traverse le monde montagne de glace)  
-(Le joueur arrive devant le boss samouraï fantôme)  
-(Le joueur bat le boss samouraï fantôme et arrive au cinquième monde)   
-(On arrive au cinquième monde)  
-(Le joueur traverse le monde forêt)  
-(Le joueur arrive devant le boss chevalier Hrölf)  
-(Le joueur bat le boss chevalier Hrölf) (Hrölf se transforme en un démon énorme)  
-
-(On arrive au cinquième monde)  
-(Le joueur traverse le monde corp de demon)  
-(Le joueur arrive devant le boss tête de démon)  
-(Le joueur bat le boss tête de démon, le jeu se termine)  
 
