@@ -49,7 +49,9 @@ Faites une rotation de 360° de votre Smartphone(en mode paysage) et vous vous r
 Le capteur de luminosité change la lumière ambiante du jeu en fonction de la lumière externe.  
   
 Jour, et le jeu passe en mode jour.  
-Nuit, et le jeu passe en mode nuit.
+Nuit, et le jeu passe en mode nuit.  
+  
+![Luminosite](http://imageshack.com/a/img537/7971/RnRcIU.png)  
 
 ## Capteur de proximité  
 Le capteur de proximité permet d'éteindre des objets grâce à l'action de votre main.
