@@ -13,3 +13,6 @@ Dans cette aventure, vous devrez partir à la conquête des fonctionnalités du 
 - Capteurs de proximité, de luminosité  
 et bien d'autres...  
 
+[Téléchargez sur Android](https://github.com/h-victor/elin-game/raw/master/play/elin-android.apk)  
+
+[Téléchargez sur Windows/Mac/Linux](https://github.com/h-victor/elin-game/raw/master/play/desktop-1.0.jar)
