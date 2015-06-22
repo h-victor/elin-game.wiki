@@ -15,4 +15,6 @@ et bien d'autres...
 
 [Téléchargez sur Android](https://github.com/h-victor/elin-game/raw/master/play/elin-android.apk)  
 
+Téléchargez sur iOS (disponible... un jour)  
+
 [Téléchargez sur Windows/Mac/Linux](https://github.com/h-victor/elin-game/raw/master/play/desktop-1.0.jar)
